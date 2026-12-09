@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Papan Pabrik Kata</title>
+<meta name="claude:search" content="Permainan belajar Bahasa Indonesia untuk siswa SD. Anak mengetuk kartu awalan, kata dasar, dan akhiran untuk merakit kata berimbuhan, melihat peluluhan huruf K, T, S, P, bermain kata ulang, dan menjawab kuis. Tampilan papan kayu dengan kartu warna-warni, mirip papan magnet kelas.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+<h1 id="t" aria-label="Papan Pabrik Kata"></h1>
+<p class="sub">Ayo rakit kata di pabrik kata! Ketuk kartu untuk menaruhnya di papan.</p>
+<nav class="tabs" role="tablist">
+<button role="tab" aria-selected="true" data-t="v1">🏭 Rakit</button>
+<button role="tab" aria-selected="false" data-t="v2">🔁 Kata Ulang</button>
+<button role="tab" aria-selected="false" data-t="v3">⭐ Kuis</button>
+</nav>
+
+<section id="v1">
+<div class="board">
+<div class="slots">
+<div><div class="lab" style="background:var(--red)">Prefiks<small>(Awalan)</small></div><div class="slot" id="sp"></div></div>
+<div class="op">+</div>
+<div><div class="lab" style="background:var(--blue)">Kata Dasar<small>(Root Word)</small></div><div class="slot" id="sr"></div></div>
+<div class="op">+</div>
+<div><div class="lab" style="background:var(--yelD);color:#1b1b1b">Sufiks<small>(Akhiran)</small></div><div class="slot" id="ss"></div></div>
+</div>
+<div class="eq">⬇</div>
+<div class="res" id="res"><div class="lab">Hasil</div><b>?</b></div>
+</div>
+<div class="note" id="note">Pilih satu kata dasar (kartu biru) untuk mulai.</div>
+<div class="chips" id="chips" aria-label="Peluluhan KSTP"><span data-k="k">k → ng</span><span data-k="t">t → n</span><span data-k="s">s → ny</span><span data-k="p">p → m</span></div>
+<div class="tray">
+<div class="grp"><div class="lab" style="background:var(--red)">Prefiks (Awalan)</div><div class="row" id="tp"></div></div>
+<div class="grp"><div class="lab" style="background:var(--blue)">Kata Dasar</div><div class="row" id="tr"></div></div>
+<div class="grp"><div class="lab" style="background:var(--yelD);color:#1b1b1b">Sufiks (Akhiran)</div><div class="row" id="ts"></div></div>
+<button class="btn" id="clr" style="background:var(--pur)">Bersihkan papan</button>
+</div>
+</section>
+
+<section id="v2" class="hide">
+<div class="panel">
+<p class="q">Kata ulang: satu jadi banyak!</p>
+<div class="row" id="ru"></div>
+<div class="big" id="ru1"></div>
+<div class="emo" id="ru2"></div>
+<p class="fb" id="ru3"></p>
+</div>
+</section>
+
+<section id="v3" class="hide">
+<div class="panel" id="qz"></div>
+</section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
